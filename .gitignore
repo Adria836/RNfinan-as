@@ -1,0 +1,3 @@
+.env
+SUPABASE_SETUP.md
+node_modules/
